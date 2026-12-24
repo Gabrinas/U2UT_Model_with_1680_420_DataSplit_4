@@ -1,0 +1,94 @@
+encoder = ConformerEncoder(num_layers=4, d_model=256, d_ff=512, num_heads=4, kernel_size=15, dropout=0.2, input_dim=256)
+phoneme_decoder = PhonemeDecoder(vocab_size=500, d_model=256, hidden_size=256, num_layers=1, dropout=0.2) GRU
+cross_attention = MultiHeadAttention(d_model=256, num_heads=4, dropout=0.2, use_positional_encoding=False)
+synthesizer = Synthesizer(d_model=256, rnn_dim=256, vocab_size=500   # Yoruba unit vocabulary size) LSTM
+optimizer = optim.Adam(model.parameters(), lr=1e-4) 
+loss_fn = nn.CrossEntropyLoss(ignore_index=pad_token, label_smoothing=0.1)
+1680/420 datasplit, seq_len = 600
+batch_size: 16
+
+
+
+
+============================================================================================================================
+491: Geneva: Switzerland: Àjọ Ìlera Àgbáyé; ẹgbẹrun mèjì ati mẹ̀rinlélogún.
+ASR @epoch30: jẹ́ẹ̀lì wa ṣigùrànlá àjọ ìlera àgbáyé àgbàrún méjì àti fẹ́ràn ìbílógun
+
+Unnormalised
+Geneva: Switzerland: Àjọ Ìlera Àgbáyé; ẹgbẹrun mèjì ati mẹ̀rinlélogún.
+jẹ́ẹ̀lì wa ṣigùrànlá àjọ ìlera àgbáyé àgbàrún méjì àti fẹ́ràn ìbílógun
+Normalised
+['geneva switzerland ajo ilera agbaye egberun meji ati merinlelogun']
+['jeeli wa siguranla ajo ilera agbaye agbarun meji ati feran ibilogun']
+BLEU score: 17.542198478193427
+WER: 0.6666666666666666
+CER: 0.3230769230769231
+
+ROUGE-L Results:
+LCS Length: 5
+LCS Sequence: ajo ilera agbaye meji ati
+Recall: 0.5555555555555556
+Precision: 0.45454545454545453
+F-score: 0.5
+============================================================================================================================
+475: Ìwádìí ọjọ́ iwájú yẹ kí ó lo àwọn àwòrán gígùn láti ṣàfihàn àwọn ìyípadà ìgbà díẹ̀ nínú ìwà ìdènà ibà ní ọ̀nà tí ó dára jù. 
+ASR @epoch35: ìwájú ọjọ́ iwájú ìrìyà kí ó lọ́wọ́ àwọn ológegò láti ṣàfihà àwọn ìyẹ̀pàdá ìgbà gíẹ̀ mi lọ, wọn ìdínú ìbà ni ọlọ̀ tí ó dára ìjògùn.
+
+Ìwádìí ọjọ́ iwájú yẹ kí ó lo àwọn àwòrán gígùn láti ṣàfihàn àwọn ìyípadà ìgbà díẹ̀ nínú ìwà ìdènà ibà ní ọ̀nà tí ó dára jù.
+ìwájú ọjọ́ iwájú ìrìyà kí ó lọ́wọ́ àwọn ológegò láti ṣàfihà àwọn ìyẹ̀pàdá ìgbà gíẹ̀ mi lọ, wọn ìdínú ìbà ni ọlọ̀ tí ó dára ìjògùn.
+Normalised
+['iwadii ojo iwaju ye ki o lo awon aworan gigun lati safihan awon iyipada igba die ninu iwa idena iba ni ona ti o dara ju']
+['iwaju ojo iwaju iriya ki o lowo awon ologego lati safiha awon iyepada igba gie mi lo won idinu iba ni olo ti o dara ijogun']
+BLEU score: 9.938112358556275
+WER: 0.5384615384615384
+CER: 0.3025210084033613
+
+ROUGE-L Results:
+LCS Length: 13
+LCS Sequence: ojo iwaju ki o awon lati awon igba iba ni ti o dara
+Recall: 0.5
+Precision: 0.5
+F-score: 0.5
+
+============================================================================================================================
+467: Ìwádìí rẹ̀ ní àwọn ààlà.
+ASR @epoch35: ṣé wà kì í rọ ní àwọn àlá?
+
+Unnormalised
+Ìwádìí rẹ̀ ní àwọn ààlà.
+ṣé wà kì í rọ ní àwọn àlá?
+Normalised
+['iwadii re ni awon aala']
+['se wa ki i ro ni awon ala']
+BLEU score: 11.044795567078939
+WER: 1.2
+CER: 0.36363636363636365
+
+ROUGE-L Results:
+LCS Length: 2
+LCS Sequence: ni awon
+Recall: 0.4
+Precision: 0.25
+F-score: 0.3076923076923077  
+
+--------------------------------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------------------------------
+============================================================================================================================
+============================================================================================================================
+============================================================================================================================
+
+============================================================================================================================
+============================================================================================================================
+
+============================================================================================================================
+============================================================================================================================
+============================================================================================================================
+============================================================================================================================
+
+
+
+
+
+
+
+
