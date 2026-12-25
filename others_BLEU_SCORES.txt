@@ -30,6 +30,26 @@ LCS Sequence: ajo ilera agbaye meji ati
 Recall: 0.5555555555555556
 Precision: 0.45454545454545453
 F-score: 0.5
+--------------------------------------------------------------------------------------------------------------
+491: Geneva: Switzerland: Àjọ Ìlera Àgbáyé; ẹgbẹrun mèjì ati mẹ̀rinlélogún.
+ASR @epoch75: jẹ́rìfà swedish island àjò ìlera àgbáyé ẹ̀gbọ̀rún méjì àti mẹ̀rílélògbọ̀n
+
+Unnormalised
+Geneva: Switzerland: Àjọ Ìlera Àgbáyé; ẹgbẹrun mèjì ati mẹ̀rinlélogún.
+jẹ́rìfà swedish island àjò ìlera àgbáyé ẹ̀gbọ̀rún méjì àti mẹ̀rílélògbọ̀n
+Normalised
+['geneva switzerland ajo ilera agbaye egberun meji ati merinlelogun']
+['jerifa swedish island ajo ilera agbaye egborun meji ati merilelogbon']
+BLEU score: 19.64073254502565
+WER: 0.5555555555555556
+CER: 0.23076923076923078
+
+ROUGE-L Results:
+LCS Length: 5
+LCS Sequence: ajo ilera agbaye meji ati
+Recall: 0.5555555555555556
+Precision: 0.5
+F-score: 0.5263157894736842
 ============================================================================================================================
 475: Ìwádìí ọjọ́ iwájú yẹ kí ó lo àwọn àwòrán gígùn láti ṣàfihàn àwọn ìyípadà ìgbà díẹ̀ nínú ìwà ìdènà ibà ní ọ̀nà tí ó dára jù. 
 ASR @epoch35: ìwájú ọjọ́ iwájú ìrìyà kí ó lọ́wọ́ àwọn ológegò láti ṣàfihà àwọn ìyẹ̀pàdá ìgbà gíẹ̀ mi lọ, wọn ìdínú ìbà ni ọlọ̀ tí ó dára ìjògùn.
@@ -72,15 +92,148 @@ Precision: 0.25
 F-score: 0.3076923076923077  
 
 --------------------------------------------------------------------------------------------------------------
+sample 467 @epoch75: ṣé wọ́n ti rẹ̀ náà wọ́n ayọ̀ yìí? (audio sounds better)
+Unnormalised
+Ìwádìí rẹ̀ ní àwọn ààlà.
+ṣé wọ́n ti rẹ̀ náà wọ́n ayọ̀ yìí?
+Normalised
+['iwadii re ni awon aala']
+['se won ti re naa won ayo yii']
+BLEU score: 5.522397783539471
+WER: 1.4
+CER: 0.7272727272727273
+
+ROUGE-L Results:
+LCS Length: 1
+LCS Sequence: re
+Recall: 0.2
+Precision: 0.125
+F-score: 0.15384615384615385
 --------------------------------------------------------------------------------------------------------------
 ============================================================================================================================
-============================================================================================================================
-============================================================================================================================
+486: Ìwádìí dátà kejì yìí bá àwọn ìlànà ìwà rere mu, kò sì nílò ìfọwọ́sowọ́pọ̀ láti ọ̀dọ̀ ìgbìmọ̀ àtúnyẹ̀wò ilé-iṣẹ́.
+ASR @epoch75: àwọn àti ìdétà èkì yìí bá àwọn ẹ̀ láti ilé ẹ̀bẹ́ rẹ̀, òbí ilé-ìfọwọ̀nsì wàpù láti ọdọ̀ ìgbìmá ti awọn ilé-ìṣẹ̀.
+
+Unnormalised
+Ìwádìí dátà kejì yìí bá àwọn ìlànà ìwà rere mu, kò sì nílò ìfọwọ́sowọ́pọ̀ láti ọ̀dọ̀ ìgbìmọ̀ àtúnyẹ̀wò ilé-iṣẹ́.
+àwọn àti ìdétà èkì yìí bá àwọn ẹ̀ láti ilé ẹ̀bẹ́ rẹ̀, òbí ilé-ìfọwọ̀nsì wàpù láti ọdọ̀ ìgbìmá ti awọn ilé-ìṣẹ̀.
+Normalised
+['iwadii data keji yii ba awon ilana iwa rere mu ko si nilo ifowosowopo lati odo igbimo atunyewo ileise']
+['awon ati ideta eki yii ba awon e lati ile ebe re obi ileifowonsi wapu lati odo igbima ti awon ileise']
+BLEU score: 8.896962872669691
+WER: 0.7894736842105263
+CER: 0.37623762376237624
+
+ROUGE-L Results:
+LCS Length: 6
+LCS Sequence: yii ba awon lati odo ileise
+Recall: 0.3157894736842105
+Precision: 0.2857142857142857
+F-score: 0.3
+--------------------------------------------------------------------------------------------------------------
+
+
 
 ============================================================================================================================
-============================================================================================================================
+488: Àwọn àǹfààní ìdíje Àwọn òǹkọ̀wé kéde pé àwọn àǹfààní ìdíje kò sí.
+ASR @epoch75: àwọn àpàní ìdíje àwọn ọkùnrin kédè pé àwọn àpàní ìdíje kòsí.
 
+Unnormalised
+Àwọn àǹfààní ìdíje Àwọn òǹkọ̀wé kéde pé àwọn àǹfààní ìdíje kò sí.
+àwọn àpàní ìdíje àwọn ọkùnrin kédè pé àwọn àpàní ìdíje kòsí.
+Normalised
+['awon anfaani idije awon onkowe kede pe awon anfaani idije ko si']
+['awon apani idije awon okunrin kede pe awon apani idije kosi']
+BLEU score: 17.423472443716534
+WER: 0.4166666666666667
+CER: 0.20634920634920634
+
+ROUGE-L Results:
+LCS Length: 7
+LCS Sequence: awon idije awon kede pe awon idije
+Recall: 0.5833333333333334
+Precision: 0.6363636363636364
+F-score: 0.6086956521739131
 ============================================================================================================================
+492: Ìròyìn nípa ibà ní Nàìjíríà ẹgbẹrun mèjì ati mèjìlélogún.
+ASR @epoch75: mo ti wọ́n yìí di pá ibà ni nàìjíríà, ẹgbẹ̀rún méjì àti méjì yẹ ló kọ́ 
+
+Unnormalised
+Ìròyìn nípa ibà ní Nàìjíríà ẹgbẹrun mèjì ati mèjìlélogún.
+mo ti wọ́n yìí di pá ibà ni nàìjíríà, ẹgbẹ̀rún méjì àti méjì yẹ ló kọ́
+Normalised
+['iroyin nipa iba ni naijiria egberun meji ati mejilelogun']
+['mo ti won yii di pa iba ni naijiria egberun meji ati meji ye lo ko']
+BLEU score: 30.130404892785684
+WER: 1.1111111111111112
+CER: 0.30357142857142855
+
+ROUGE-L Results:
+LCS Length: 6
+LCS Sequence: iba ni naijiria egberun meji ati
+Recall: 0.6666666666666666
+Precision: 0.375
+F-score: 0.4800000000000001
+============================================================================================================================
+500: Àwọn àwòrán àti ìwọ̀n wíwọlé àwọ̀n tí a fi oògùn pa, lílò, àti àwọ̀n fún olúkúlùkù ní Áfíríkà láti ọdún ẹgbẹrun mèjì sí ẹgbẹrun mèjì ati ogún.
+ASR @epoch75: àwọn àwòrán àti ìwọ̀ wípọ̀lẹ̀ àwọn tí a fì oògùn gbà ni yóò àti àwọ̀ fún olùkúyúkú ní áfíríkà láti ọ̀dọ̀ ẹgbẹ̀rún méjì sí ẹgbẹ̀rún méjì àti oògùn.
+
+Unnormalised
+Àwọn àwòrán àti ìwọ̀n wíwọlé àwọ̀n tí a fi oògùn pa, lílò, àti àwọ̀n fún olúkúlùkù ní Áfíríkà láti ọdún ẹgbẹrun mèjì sí ẹgbẹrun mèjì ati ogún.
+àwọn àwòrán àti ìwọ̀ wípọ̀lẹ̀ àwọn tí a fì oògùn gbà ni yóò àti àwọ̀ fún olùkúyúkú ní áfíríkà láti ọ̀dọ̀ ẹgbẹ̀rún méjì sí ẹgbẹ̀rún méjì àti oògùn.
+Normalised
+['awon aworan ati iwon wiwole awon ti a fi oogun pa lilo ati awon fun olukuluku ni afirika lati odun egberun meji si egberun meji ati ogun']
+['awon aworan ati iwo wipole awon ti a fi oogun gba ni yoo ati awo fun olukuyuku ni afirika lati odo egberun meji si egberun meji ati oogun']
+BLEU score: 38.780962066400505
+WER: 0.3333333333333333
+CER: 0.09558823529411764
+
+ROUGE-L Results:
+LCS Length: 19
+LCS Sequence: awon aworan ati awon ti a fi oogun ati fun ni afirika lati egberun meji si egberun meji ati
+Recall: 0.7037037037037037
+Precision: 0.6785714285714286
+F-score: 0.6909090909090909
+============================================================================================================================
+473: Nítorí náà, a gbọ́dọ̀ túmọ̀ àwọn àwárí rẹ̀ pẹ̀lú ìṣọ́ra, àti àwọn ìparí tí a fà láti inú àpẹẹrẹ kékeré yìí lè má ṣeé ṣe gbogbogbòò.
+ASR @epoch75: mítorí náà, abọ́lọ́ọ̀tù máa ń wà rí rẹ̀ pẹ̀lú ìṣóra àti àwọn ìpàdé tí a fà láti inú àpẹ̀rẹ̀ kékeré, yìí ilé máa ṣe ìgbogbo ogbo.
+
+Unnormalised
+Nítorí náà, a gbọ́dọ̀ túmọ̀ àwọn àwárí rẹ̀ pẹ̀lú ìṣọ́ra, àti àwọn ìparí tí a fà láti inú àpẹẹrẹ kékeré yìí lè má ṣeé ṣe gbogbogbòò.
+mítorí náà, abọ́lọ́ọ̀tù máa ń wà rí rẹ̀ pẹ̀lú ìṣóra àti àwọn ìpàdé tí a fà láti inú àpẹ̀rẹ̀ kékeré, yìí ilé máa ṣe ìgbogbo ogbo.
+Normalised
+['nitori naa a gbodo tumo awon awari re pelu isora ati awon ipari ti a fa lati inu apeere kekere yii le ma see se gbogbogboo']
+['mitori naa abolootu maa n wa ri re pelu isora ati awon ipade ti a fa lati inu apere kekere yii ile maa se igbogbo ogbo']
+BLEU score: 30.299282065335234
+WER: 0.5
+CER: 0.19672131147540983
+
+ROUGE-L Results:
+LCS Length: 14
+LCS Sequence: naa re pelu isora ati awon ti a fa lati inu kekere yii se
+Recall: 0.5384615384615384
+Precision: 0.5384615384615384
+F-score: 0.5384615384615384
+============================================================================================================================
+452: Mẹ̀ta Awọn Ile-iwosan Aladani/Awọn Ile-iwosan/Awọn Iṣẹ Aladani igba ati ọ̀kandínlogójì mẹ̀rindínlọgbọ̀n.
+ASR @epoch75: láìtà, àwọn ilé ìwòsàn aládàáni, àwọn ilé ìwòsàn, àwọn iṣẹ́ aládàáni ìgbà àti ọkọ̀dínlógunji mẹrí dínlọ̀gbọ́n
+
+Unnormalised
+Mẹ̀ta Awọn Ile-iwosan Aladani/Awọn Ile-iwosan/Awọn Iṣẹ Aladani igba ati ọ̀kandínlogójì mẹ̀rindínlọgbọ̀n.
+láìtà, àwọn ilé ìwòsàn aládàáni, àwọn ilé ìwòsàn, àwọn iṣẹ́ aládàáni ìgbà àti ọkọ̀dínlógunji mẹrí dínlọ̀gbọ́n
+Normalised
+['meta awon ileiwosan aladaniawon ileiwosanawon ise aladani igba ati okandinlogoji merindinlogbon']
+['laita awon ile iwosan aladaani awon ile iwosan awon ise aladaani igba ati okodinlogunji meri dinlogbon']
+BLEU score: 5.816635421147515
+WER: 1.0909090909090908
+CER: 0.14736842105263157
+
+ROUGE-L Results:
+LCS Length: 4
+LCS Sequence: awon ise igba ati
+Recall: 0.36363636363636365
+Precision: 0.25
+F-score: 0.2962962962962963
 ============================================================================================================================
 ============================================================================================================================
 ============================================================================================================================
