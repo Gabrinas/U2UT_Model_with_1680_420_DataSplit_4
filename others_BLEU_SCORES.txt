@@ -50,6 +50,28 @@ LCS Sequence: ajo ilera agbaye meji ati
 Recall: 0.5555555555555556
 Precision: 0.5
 F-score: 0.5263157894736842
+
+--------------------------------------------------------------------------------------------------------------
+491: Geneva: Switzerland: Àjọ Ìlera Àgbáyé; ẹgbẹrun mèjì ati mẹ̀rinlélogún.
+ASR @epoch207: jẹ́ nípa ṣàìgbà àgbà àìsẹ̀yì ìrà àgbáyé ẹgbẹ̀rúní tí àti mẹ́rin lóògùn
+
+Unnormalised
+Geneva: Switzerland: Àjọ Ìlera Àgbáyé; ẹgbẹrun mèjì ati mẹ̀rinlélogún.
+jẹ́ nípa ṣàìgbà àgbà àìsẹ̀yì ìrà àgbáyé ẹgbẹ̀rúní tí àti mẹ́rin lóògùn
+Normalised
+['geneva switzerland ajo ilera agbaye egberun meji ati merinlelogun']
+['je nipa saigba agba aiseyi ira agbaye egberuni ti ati merin loogun']
+BLEU score: 4.02724819242185
+WER: 1.1111111111111112
+CER: 0.4
+
+(s2st_env) gabriel@Sobola-Gabriel:~/s2st_project$ python lcm_subsequent.py
+ROUGE-L Results:
+LCS Length: 2
+LCS Sequence: agbaye ati
+Recall: 0.2222222222222222
+Precision: 0.16666666666666666
+F-score: 0.1904761904761905
 ============================================================================================================================
 475: Ìwádìí ọjọ́ iwájú yẹ kí ó lo àwọn àwòrán gígùn láti ṣàfihàn àwọn ìyípadà ìgbà díẹ̀ nínú ìwà ìdènà ibà ní ọ̀nà tí ó dára jù. 
 ASR @epoch35: ìwájú ọjọ́ iwájú ìrìyà kí ó lọ́wọ́ àwọn ológegò láti ṣàfihà àwọn ìyẹ̀pàdá ìgbà gíẹ̀ mi lọ, wọn ìdínú ìbà ni ọlọ̀ tí ó dára ìjògùn.
@@ -69,7 +91,46 @@ LCS Sequence: ojo iwaju ki o awon lati awon igba iba ni ti o dara
 Recall: 0.5
 Precision: 0.5
 F-score: 0.5
+-----------------------------------------------------------------------------------------------------------------------------
+475: Ìwádìí ọjọ́ iwájú yẹ kí ó lo àwọn àwòrán gígùn láti ṣàfihàn àwọn ìyípadà ìgbà díẹ̀ nínú ìwà ìdènà ibà ní ọ̀nà tí ó dára jù.
+ASR @epoch144: ìwá ìyàwó jẹ́ iwájú ìyẹ̀tì rẹ̀ ọwọ́ mú gbígbọ̀ láti ṣàbí àwọn wáyé bàbá ìgbà gíẹ̀ ní bá ìwà ìgbéyàwó mùsùlùmí.
 
+Unnormalised
+Ìwádìí ọjọ́ iwájú yẹ kí ó lo àwọn àwòrán gígùn láti ṣàfihàn àwọn ìyípadà ìgbà díẹ̀ nínú ìwà ìdènà ibà ní ọ̀nà tí ó dára jù.
+ìwá ìyàwó jẹ́ iwájú ìyẹ̀tì rẹ̀ ọwọ́ mú gbígbọ̀ láti ṣàbí àwọn wáyé bàbá ìgbà gíẹ̀ ní bá ìwà ìgbéyàwó mùsùlùmí.
+Normalised
+['iwadii ojo iwaju ye ki o lo awon aworan gigun lati safihan awon iyipada igba die ninu iwa idena iba ni ona ti o dara ju']
+['iwa iyawo je iwaju iyeti re owo mu gbigbo lati sabi awon waye baba igba gie ni ba iwa igbeyawo musulumi']
+BLEU score: 2.2401160717610957
+WER: 0.8846153846153846
+CER: 0.5210084033613446
+
+ROUGE-L Results:
+LCS Length: 5
+LCS Sequence: iwaju lati awon igba ni
+Recall: 0.19230769230769232
+Precision: 0.23809523809523808
+F-score: 0.21276595744680848
+-----------------------------------------------------------------------------------------------------------------------------
+475: Ìwádìí ọjọ́ iwájú yẹ kí ó lo àwọn àwòrán gígùn láti ṣàfihàn àwọn ìyípadà ìgbà díẹ̀ nínú ìwà ìdènà ibà ní ọ̀nà tí ó dára jù.
+ASR @epoch207: ìwọ̀n jẹ̀bísà ìwọ̀n àtúnyẹ̀ tún lọ́wọ́ àwọn òrùn ìròyìn láti ṣàfíáwọ̀ yìí bàtà ìgbà àti ẹgbẹ́ nígbà ìwọ̀n ìwọ̀n ìlẹ̀ ìwọ̀n ti ó máa nàìjíríà
+
+Unnormalised
+Ìwádìí ọjọ́ iwájú yẹ kí ó lo àwọn àwòrán gígùn láti ṣàfihàn àwọn ìyípadà ìgbà díẹ̀ nínú ìwà ìdènà ibà ní ọ̀nà tí ó dára jù.
+ìwọ̀n jẹ̀bísà ìwọ̀n àtúnyẹ̀ tún lọ́wọ́ àwọn òrùn ìròyìn láti ṣàfíáwọ̀ yìí bàtà ìgbà àti ẹgbẹ́ nígbà ìwọ̀n ìwọ̀n ìlẹ̀ ìwọ̀n ti ó máa nàìjíríà
+Normalised
+['iwadii ojo iwaju ye ki o lo awon aworan gigun lati safihan awon iyipada igba die ninu iwa idena iba ni ona ti o dara ju']
+['iwon jebisa iwon atunye tun lowo awon orun iroyin lati safiawo yii bata igba ati egbe nigba iwon iwon ile iwon ti o maa naijiria']
+BLEU score: 3.63934127749461
+WER: 0.8076923076923077
+CER: 0.5546218487394958
+
+ROUGE-L Results:
+LCS Length: 5
+LCS Sequence: awon lati igba ti o
+Recall: 0.19230769230769232
+Precision: 0.2
+F-score: 0.19607843137254902
 ============================================================================================================================
 467: Ìwádìí rẹ̀ ní àwọn ààlà.
 ASR @epoch35: ṣé wà kì í rọ ní àwọn àlá?
@@ -110,6 +171,25 @@ Recall: 0.2
 Precision: 0.125
 F-score: 0.15384615384615385
 --------------------------------------------------------------------------------------------------------------
+467: Ìwádìí rẹ̀ ní àwọn ààlà.
+ASR @epoch207: kìí wà kìí rẹ̀ mẹ́ ọwọ́ ara ẹ̀gbà.
+
+Unnormalised
+Ìwádìí rẹ̀ ní àwọn ààlà.
+kìí wà kìí rẹ̀ mẹ́ ọwọ́ ara ẹ̀gbà.
+Normalised
+['iwadii re ni awon aala']
+['kii wa kii re me owo ara egba']
+BLEU score: 5.522397783539471
+WER: 1.4
+CER: 0.6363636363636364
+
+ROUGE-L Results:
+LCS Length: 1
+LCS Sequence: re
+Recall: 0.2
+Precision: 0.125
+F-score: 0.15384615384615385
 ============================================================================================================================
 486: Ìwádìí dátà kejì yìí bá àwọn ìlànà ìwà rere mu, kò sì nílò ìfọwọ́sowọ́pọ̀ láti ọ̀dọ̀ ìgbìmọ̀ àtúnyẹ̀wò ilé-iṣẹ́.
 ASR @epoch75: àwọn àti ìdétà èkì yìí bá àwọn ẹ̀ láti ilé ẹ̀bẹ́ rẹ̀, òbí ilé-ìfọwọ̀nsì wàpù láti ọdọ̀ ìgbìmá ti awọn ilé-ìṣẹ̀.
@@ -194,6 +274,26 @@ LCS Sequence: awon aworan ati awon ti a fi oogun ati fun ni afirika lati egberun
 Recall: 0.7037037037037037
 Precision: 0.6785714285714286
 F-score: 0.6909090909090909
+---------------------------------------------------------------------------------------------------------------------------------------
+500: Àwọn àwòrán àti ìwọ̀n wíwọlé àwọ̀n tí a fi oògùn pa, lílò, àti àwọ̀n fún olúkúlùkù ní Áfíríkà láti ọdún ẹgbẹrun mèjì sí ẹgbẹrun mèjì ati ogún.
+ASR @epoch144: àwọn àwòrán àti ìwọ̀ wípọ̀lẹ̀ àwọn tí a fì oògùn gbà ni yóò àti àwọ̀ fún olùkùlùkù ní áfíríkà láti ọ̀dọ̀ ẹgbẹ̀rún méjì sí ẹgbẹ̀rún méjì àti oògùn.
+
+Unnormalised
+Àwọn àwòrán àti ìwọ̀n wíwọlé àwọ̀n tí a fi oògùn pa, lílò, àti àwọ̀n fún olúkúlùkù ní Áfíríkà láti ọdún ẹgbẹrun mèjì sí ẹgbẹrun mèjì ati ogún.
+àwọn àwòrán àti ìwọ̀ wípọ̀lẹ̀ àwọn tí a fì oògùn gbà ni yóò àti àwọ̀ fún olùkùlùkù ní áfíríkà láti ọ̀dọ̀ ẹgbẹ̀rún méjì sí ẹgbẹ̀rún méjì àti oògùn.
+Normalised
+['awon aworan ati iwon wiwole awon ti a fi oogun pa lilo ati awon fun olukuluku ni afirika lati odun egberun meji si egberun meji ati ogun']
+['awon aworan ati iwo wipole awon ti a fi oogun gba ni yoo ati awo fun olukuluku ni afirika lati odo egberun meji si egberun meji ati oogun']
+BLEU score: 46.56334880525637
+WER: 0.2962962962962963
+CER: 0.08823529411764706
+
+ROUGE-L Results:
+LCS Length: 20
+LCS Sequence: awon aworan ati awon ti a fi oogun ati fun olukuluku ni afirika lati egberun meji si egberun meji ati
+Recall: 0.7407407407407407
+Precision: 0.7142857142857143
+F-score: 0.7272727272727273
 ============================================================================================================================
 473: Nítorí náà, a gbọ́dọ̀ túmọ̀ àwọn àwárí rẹ̀ pẹ̀lú ìṣọ́ra, àti àwọn ìparí tí a fà láti inú àpẹẹrẹ kékeré yìí lè má ṣeé ṣe gbogbogbòò.
 ASR @epoch75: mítorí náà, abọ́lọ́ọ̀tù máa ń wà rí rẹ̀ pẹ̀lú ìṣóra àti àwọn ìpàdé tí a fà láti inú àpẹ̀rẹ̀ kékeré, yìí ilé máa ṣe ìgbogbo ogbo.
@@ -235,9 +335,106 @@ Recall: 0.36363636363636365
 Precision: 0.25
 F-score: 0.2962962962962963
 ============================================================================================================================
-============================================================================================================================
-============================================================================================================================
+447: Ìyàtọ̀ yìí lè ṣe àfihàn àwọn ohun tó díjú nípa àṣà àti àyíká.
+ASR @epoch144: ìyàtò yìí le ṣe àfihò àwọn ohun tí ó bíjọ́ lè pa àṣà tí ẹ̀yìn ká.
 
+Unnormalised
+Ìyàtọ̀ yìí lè ṣe àfihàn àwọn ohun tó díjú nípa àṣà àti àyíká.
+ìyàtò yìí le ṣe àfihò àwọn ohun tí ó bíjọ́ lè pa àṣà tí ẹ̀yìn ká.
+Normalised
+['iyato yii le se afihan awon ohun to diju nipa asa ati ayika']
+['iyato yii le se afiho awon ohun ti o bijo le pa asa ti eyin ka']
+BLEU score: 18.92240568795935
+WER: 0.6923076923076923
+CER: 0.22033898305084745
+
+ROUGE-L Results:
+LCS Length: 7
+LCS Sequence: iyato yii le se awon ohun asa
+Recall: 0.5384615384615384
+Precision: 0.4375
+F-score: 0.4827586206896552
+---------------------------------------------------------------------------------------------------------------------------------------
+447: Ìyàtọ̀ yìí lè ṣe àfihàn àwọn ohun tó díjú nípa àṣà àti àyíká.
+ASR @epoch207: ìyá tó yín le ṣe àfiyọ̀ àwọn ọ̀hùn tí ó gbìjú nípa àṣà tí àyíká.
+
+Unnormalised
+Ìyàtọ̀ yìí lè ṣe àfihàn àwọn ohun tó díjú nípa àṣà àti àyíká.
+ìyá tó yín le ṣe àfiyọ̀ àwọn ọ̀hùn tí ó gbìjú nípa àṣà tí àyíká.
+Normalised
+['iyato yii le se afihan awon ohun to diju nipa asa ati ayika']
+['iya to yin le se afiyo awon ohun ti o gbiju nipa asa ti ayika']
+BLEU score: 9.782375748961453
+WER: 0.6153846153846154
+CER: 0.1694915254237288
+
+ROUGE-L Results:
+LCS Length: 7
+LCS Sequence: le se awon ohun nipa asa ayika
+Recall: 0.5384615384615384
+Precision: 0.4666666666666667
+F-score: 0.5
+============================================================================================================================
+464: Ní ọ̀pọ̀lọpọ̀ àwọn agbègbè ìgbèríko, àwọn ìdènà wọ̀nyí lè ṣe pàtàkì bí ìmọ̀, bí kò bá tilẹ̀ jẹ́ bẹ́ẹ̀ jù bẹ́ẹ̀ lọ.
+ASR @epoch144: ní àpò lọpọ àwọn agbègbè ìgbèrè kó, àwọn ìdènàwọ̀nyí lẹ ṣe pàtàkì bíi ìmọ̀, mi kọ́ bá sí ilé ìjọba ẹlọ.
+
+Unnormalised
+Ní ọ̀pọ̀lọpọ̀ àwọn agbègbè ìgbèríko, àwọn ìdènà wọ̀nyí lè ṣe pàtàkì bí ìmọ̀, bí kò bá tilẹ̀ jẹ́ bẹ́ẹ̀ jù bẹ́ẹ̀ lọ.
+ní àpò lọpọ àwọn agbègbè ìgbèrè kó, àwọn ìdènàwọ̀nyí lẹ ṣe pàtàkì bíi ìmọ̀, mi kọ́ bá sí ilé ìjọba ẹlọ.
+Normalised
+['ni opolopo awon agbegbe igberiko awon idena wonyi le se pataki bi imo bi ko ba tile je bee ju bee lo']
+['ni apo lopo awon agbegbe igbere ko awon idenawonyi le se pataki bii imo mi ko ba si ile ijoba elo']
+BLEU score: 10.357571981800158
+WER: 0.6363636363636364
+CER: 0.21
+
+ROUGE-L Results:
+LCS Length: 10
+LCS Sequence: ni awon agbegbe awon le se pataki imo ko ba
+Recall: 0.45454545454545453
+Precision: 0.47619047619047616
+F-score: 0.46511627906976744
+---------------------------------------------------------------------------------------------------------------------------------------
+464: Ní ọ̀pọ̀lọpọ̀ àwọn agbègbè ìgbèríko, àwọn ìdènà wọ̀nyí lè ṣe pàtàkì bí ìmọ̀, bí kò bá tilẹ̀ jẹ́ bẹ́ẹ̀ jù bẹ́ẹ̀ lọ.
+ASR @epoch207: ìyá ọkọ̀ bá pa ọwọ́ àbúrì pé ìyìí bírìpọ̀, àwọn ìlú ọmọ, ilé ìṣí bàtàkì nígbọ̀n, bí wọ́n wà sírẹ̀ jẹ́ ẹ̀ṣùlẹ́ ìgbọ̀n.
+
+Unnormalised
+Ní ọ̀pọ̀lọpọ̀ àwọn agbègbè ìgbèríko, àwọn ìdènà wọ̀nyí lè ṣe pàtàkì bí ìmọ̀, bí kò bá tilẹ̀ jẹ́ bẹ́ẹ̀ jù bẹ́ẹ̀ lọ.
+ìyá ọkọ̀ bá pa ọwọ́ àbúrì pé ìyìí bírìpọ̀, àwọn ìlú ọmọ, ilé ìṣí bàtàkì nígbọ̀n, bí wọ́n wà sírẹ̀ jẹ́ ẹ̀ṣùlẹ́ ìgbọ̀n.
+Normalised
+['ni opolopo awon agbegbe igberiko awon idena wonyi le se pataki bi imo bi ko ba tile je bee ju bee lo']
+['iya oko ba pa owo aburi pe iyii biripo awon ilu omo ile isi bataki nigbon bi won wa sire je esule igbon']
+BLEU score: 2.328734903585348
+WER: 1.0454545454545454
+CER: 0.56
+
+ROUGE-L Results:
+LCS Length: 3
+LCS Sequence: awon bi je
+Recall: 0.13636363636363635
+Precision: 0.13043478260869565
+F-score: 0.1333333333333333
+============================================================================================================================
+483: P: Ìṣàkóso Ẹ̀kọ́; Adetayo J.
+ASR @epoch144: ilé ìṣàkóso ẹ̀kọ́ àdí táyò jé
+
+Unnormalised
+P: Ìṣàkóso Ẹ̀kọ́; Adetayo J.
+ilé ìṣàkóso ẹ̀kọ́ àdí táyò jé
+Normalised
+['p isakoso eko adetayo j']
+['ile isakoso eko adi tayo je']
+BLEU score: 16.233395773754946
+WER: 0.8
+CER: 0.2608695652173913
+
+ROUGE-L Results:
+LCS Length: 2
+LCS Sequence: isakoso eko
+Recall: 0.4
+Precision: 0.3333333333333333
+F-score: 0.3636363636363636
+============================================================================================================================
 
 
 
